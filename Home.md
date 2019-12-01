@@ -4,6 +4,8 @@
 
 * Connect
 
+`xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"`
+
 `xmlns:xamlErrorsExtension="clr-namespace:XamlHasErrorsAttached;assembly=XamlHasErrorsAttached"`
 
 * Root behavior
