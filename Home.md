@@ -21,5 +21,7 @@
 * Button with IsEnabled binding
 
 `<Button Grid.Row="1" IsEnabled="{Binding (xamlErrorsExtension:HasErrorsAttached.HasErrors), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Grid}}, Converter={StaticResource InverseBoolean}}">`
+
 `    <TextBlock Text="ok"/>`
+
 `</Button>`
