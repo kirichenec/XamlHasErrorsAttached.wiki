@@ -21,13 +21,13 @@ xmlns:xamlErrorsExtension="clr-namespace:XamlHasErrorsAttached;assembly=XamlHasE
 ...
 ```
 
-* Textbox with validation
+* Textbox with validation inside root
 
 ```xaml
 <TextBox Grid.Row="0" Text="{Binding NumberThree, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged, NotifyOnValidationError=True}"/>
 ```
 
-* Button with IsEnabled binding
+* Button with IsEnabled binding inside root
 
 ```xaml
 <Button Grid.Row="1" IsEnabled="{Binding (xamlErrorsExtension:HasErrorsAttached.HasErrors), RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Grid}}, Converter={StaticResource InverseBoolean}}">
