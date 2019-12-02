@@ -1,12 +1,18 @@
 # Welcome to the XamlHasErrorsAttached wiki!
 
-## Using example:
+## Using example
 
 * Connect
 
 ```xaml
 xmlns:i="http://schemas.microsoft.com/expression/2010/interactivity"
 xmlns:xamlErrorsExtension="clr-namespace:XamlHasErrorsAttached;assembly=XamlHasErrorsAttached"
+```
+
+* Resousces
+
+```xaml
+<xamlErrorsExtension:InverseBooleanConverter x:Key="InverseBoolean"/>
 ```
 
 * Root behavior
