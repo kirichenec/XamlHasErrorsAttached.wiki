@@ -20,7 +20,7 @@ xmlns:xamlErrorsExtension="clr-namespace:XamlHasErrorsAttached;assembly=XamlHasE
 ```xaml
 <Grid Grid.Row="0"
       Background="#FFFFBFBF">
-      <!--Optional: xamlErrorsExtension:HasErrorsAttached.HasErrors="False"-->
+      <!--Optional: xamlErrorsExtension:HasErrorsAttached.HasErrors="{Binding SomeHasErrorsProperty}"-->
     <i:Interaction.Behaviors>
         <xamlErrorsExtension:HasErrorsInitBehavior/>
     </i:Interaction.Behaviors>
